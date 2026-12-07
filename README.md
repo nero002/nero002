@@ -6,15 +6,15 @@ Joined GitHub **8** years ago.
 
 | All Time | Last Year | Top languages (last year) |
 |----------|-----------|---------------------------|
-| **45** public repos | **211** commits | ![JavaScript](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23f1e05a&message=JavaScript%2096%25) |
-| **522** commits | **0** issues | ![HTML](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23e34c26&message=HTML%203%25) |
+| **45** public repos | **212** commits | ![JavaScript](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23f1e05a&message=JavaScript%2096%25) |
+| **523** commits | **0** issues | ![HTML](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23e34c26&message=HTML%203%25) |
 | **4** issues | **8** PRs | ![Kotlin](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23A97BFF&message=Kotlin%200%25) |
-| **66** PRs | ![+2,661](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B2%2C661) lines added |  |
-| **17** stars | ![-1,177](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-1%2C177) lines removed |  |
+| **66** PRs | ![+2,666](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B2%2C666) lines added |  |
+| **17** stars | ![-1,182](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-1%2C182) lines removed |  |
 
 ## Most Active Projects (Last Year)
 
-- [nero002](https://github.com/nero002/nero002) - 202 commits, ![+2,608](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B2%2C608) ![-1,169](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-1%2C169)
+- [nero002](https://github.com/nero002/nero002) - 203 commits, ![+2,613](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B2%2C613) ![-1,174](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-1%2C174)
 - [reelcue-privacy](https://github.com/nero002/reelcue-privacy) - 7 commits, ![+53](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B53) ![-8](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-8)
 - [News-App-Kulu-assigment](https://github.com/nero002/News-App-Kulu-assigment) - 1 commits, ![+0](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B0) ![0](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=0)
 
